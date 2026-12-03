@@ -20,6 +20,12 @@ Once the first AD works, the daily loop is short: start or pick up, answer decis
 
 > Use the alignment-docs skill: read `<path or link to the AD>` and pick up the work from its Current state.
 
+**Or just ask, in plain words:**
+
+> Where are we on `<work title or workstream>`? What decisions are needed from me?
+
+The tool finds the AD in your root folder by its title, reads it, and answers with the status, the next step, and each decision that waits on you, with its options. It doesn't start work until you say so. This is the fastest way to start a day, or to check in from your phone.
+
 **See what's open:**
 
 > Use the alignment-docs skill: list my open ADs in `<root folder>`, with each one's status and its "Next:" line.

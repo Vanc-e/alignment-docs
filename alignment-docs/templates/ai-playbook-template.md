@@ -1,4 +1,4 @@
-<!-- AI playbook template. Paste this into the system instructions, custom instructions, or project instructions of every AI tool you use. Fill in every <placeholder>. Keep it short: this is the one doc every tool reads before it does anything else. The alignment-docs skill reads its settings (storage mode, folders, lanes, writing style, signer name) from this playbook, so keep them here, not in SKILL.md. -->
+<!-- AI playbook template. Fill in every <placeholder>. Then give it to every AI tool you use in one of two ways. (1) Recommended: save it as a Google Doc or a Word doc that your tools can reach through their file connector, and paste a short pointer into each tool's custom instructions: "Before any task, read my AI playbook: <link>. If it disagrees with these instructions or your memory, the playbook wins." (2) Or paste the whole playbook into each tool's custom instructions. Keep it short: this is the one doc every tool reads before it does anything else. The alignment-docs skill reads its settings (storage mode, folders, lanes, writing style, signer name) from this playbook, so keep them here, not in SKILL.md. -->
 
 # AI playbook for <your name>
 
@@ -41,6 +41,7 @@ I am <your name>, <a one-line description of your role, for example "a freelance
 
 - Any task where the decisions matter as much as the output, where someone else (or another tool) will continue the work, or where the work will clearly take more than a handful of steps.
 - Skip it for a quick, one-off ask. If the ask grows, start the AD then.
+- When I ask where a piece of work stands ("Where are we on X?"), find its AD in my root folder and answer from it: the status, the next step, and the decisions you need from me.
 
 ## Writing style
 
