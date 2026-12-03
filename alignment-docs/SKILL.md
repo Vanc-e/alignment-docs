@@ -116,7 +116,7 @@ End each line or paragraph with its date and the name of who wrote it, `(YYYY-MM
 ## Create an AD
 
 1. Check that no AD for this work already exists (search for the slug and the topic). If one exists, continue it (see "Pick up an AD").
-2. Read first: the notes, tickets and source documents related to the work. Cite the date of each one that you use.
+2. Read first: any context the user points you to (links, files, folders, pasted notes or chats), then the notes, tickets and source documents related to the work. Cite the date of each one that you use. In the AD, list the sources the next reader needs under "How to pick this up", and write any fact that exists only in pasted text or in the chat into the AD itself.
 3. Decide simple or map AD (see above).
 4. Align before you file: pitch the user a short plan with the Goal, the Initial state, the Current state, the Target state and the planned steps (the first "Next:"). Add known details where necessary. Change the plan until the user approves it. Do not create the folder or the AD before the approval.
 5. Once approved, create the folder (the ticket) and the AD with the layout above. Mode B: create `YYYY-MM-DD-slug/`, then write `<slug>-alignment.md` inside it with Markdown headings as in "Layout", and add links to the files the work needs. Mode A: create the Drive folder, then the Google Doc; you can create it from Markdown text, since Google Drive converts headings and lists. In that Markdown, write Path step numbers as `1\.` and typed list items as `\- `, so they stay plain text and do not become real lists (see "Google Docs details" for why, and for the named-range step). Target state lines can be normal Markdown bullets.

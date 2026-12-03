@@ -11,6 +11,7 @@ Settings move out of the skill, so updates no longer overwrite them.
 - Removed `scripts/export-ads-to-md.gs`. A nightly export is an extension, not part of the skill. The README explains how Mode B works as an Obsidian vault.
 - README: setup steps, an install fix for ChatGPT (the file is too long to paste into custom instructions), and the tool requirement stated up front.
 - The skill description now also mentions tickets, handoffs, and switching tools.
+- Starting an AD: the start prompt now points the tool at your context (links, files, folders, pasted notes). The skill reads that context first, lists it under "How to pick this up", and writes facts that exist only in pasted text into the AD.
 - The example AD follows the signing rule.
 
 ## 1.0.1 - 2026-12-03
