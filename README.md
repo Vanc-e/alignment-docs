@@ -51,7 +51,7 @@ Start with one tool. Add the others once the first AD works.
 
 1. **Fill in the playbook.** Copy [ai-playbook-template.md](alignment-docs/templates/ai-playbook-template.md), fill in every `<placeholder>`, and paste it into your tool's standing instructions.
 2. **Install the skill.** Pick your tool in the [install guide](docs/install.md).
-3. **Start a task.** Use the start prompt below, approve the plan, and watch the AD fill in.
+3. **Start a task.** Use the start prompt below, point it at any context you already have, approve the plan, and watch the AD fill in.
 
 A full walkthrough of your first task is in [docs/getting-started.md](docs/getting-started.md).
 
@@ -72,7 +72,9 @@ Step-by-step versions, and what each tool needs to reach your files: [docs/insta
 
 **Start a task:**
 
-> Use the alignment-docs skill: pitch me a plan for `<task>` with Goal, Initial state, Target state, Current state and Path, and wait for my OK before you file it.
+> Use the alignment-docs skill: pitch me a plan for `<task>` with Goal, Initial state, Target state, Current state and Path, and wait for my OK before you file it. Read related context here to form your understanding: `<links, files, folders, or pasted notes>`.
+
+The last sentence is optional, but it's where most of the value starts. Point the tool at what you already have: meeting notes, a brief, an email thread, a folder, or a chat you paste in. The tool reads it before it pitches, so the plan starts from your context, not a blank page. The AD then lists those sources under "How to pick this up", so the next tool reads the same context.
 
 **Pick up in another tool:**
 

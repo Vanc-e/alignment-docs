@@ -8,7 +8,16 @@ Pick a real task that takes more than one chat but less than a week. For example
 
 Send the start prompt:
 
-> Use the alignment-docs skill: pitch me a plan for `<task>` with Goal, Initial state, Target state, Current state and Path, and wait for my OK before you file it.
+> Use the alignment-docs skill: pitch me a plan for `<task>` with Goal, Initial state, Target state, Current state and Path, and wait for my OK before you file it. Read related context here to form your understanding: `<links, files, folders, or pasted notes>`.
+
+**Give it context.** The last sentence is optional, but use it whenever you have something. For example:
+
+- the meeting notes or transcript where the task came up,
+- a brief, a spec, or the email thread with the request,
+- a folder that already holds the work,
+- a chat with another AI tool, pasted in.
+
+The tool reads these before it pitches, so the plan starts from what you already know. They also become part of the AD: the tool lists them under "How to pick this up", and writes any fact that exists only in pasted text into the AD itself. That way the next tool gets the same context without you giving it again.
 
 **What you'll see:** a short pitch with the five parts filled in, plus the first planned steps. Nothing is created yet.
 

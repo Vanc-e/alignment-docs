@@ -4,7 +4,7 @@ Once the first AD works, the daily loop is short: start or pick up, answer decis
 
 ### The daily loop
 
-1. **Start or pick up.** New work gets the start prompt. Work in progress gets the pick-up prompt with the AD's link.
+1. **Start or pick up.** New work gets the start prompt, plus any context you already have (notes, a brief, a folder, a pasted chat). Work in progress gets the pick-up prompt with the AD's link.
 2. **Decide.** Answer the questions the tool can't answer for you.
 3. **Approve the path.** The tool works only after your OK.
 4. **Check in.** Read the AD's Current state any time. It always says where things stand and what's next.
@@ -14,7 +14,7 @@ Once the first AD works, the daily loop is short: start or pick up, answer decis
 
 **Start a task:**
 
-> Use the alignment-docs skill: pitch me a plan for `<task>` with Goal, Initial state, Target state, Current state and Path, and wait for my OK before you file it.
+> Use the alignment-docs skill: pitch me a plan for `<task>` with Goal, Initial state, Target state, Current state and Path, and wait for my OK before you file it. Read related context here to form your understanding: `<links, files, folders, or pasted notes>`.
 
 **Pick up a task:**
 

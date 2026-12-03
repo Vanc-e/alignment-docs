@@ -35,7 +35,9 @@ Second brains (Obsidian, Notion, a custom notes app) need too much upkeep: anoth
 
 Use this to kick off a new task:
 
-> Use the alignment-docs skill: pitch me a plan for `<task>` with Goal, Initial state, Target state, Current state and Path, and wait for my OK before you file it.
+> Use the alignment-docs skill: pitch me a plan for `<task>` with Goal, Initial state, Target state, Current state and Path, and wait for my OK before you file it. Read related context here to form your understanding: `<links, files, folders, or pasted notes>`.
+
+The last sentence is optional. Point the tool at what you already have (meeting notes, a brief, an email thread, a folder, or a pasted chat), so the plan starts from your context. The AD lists those sources, so the next tool reads them too.
 
 ## Pick up prompt
 
