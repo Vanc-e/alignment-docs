@@ -17,9 +17,14 @@ Second brains (Obsidian, Notion, a custom notes app) need too much upkeep: anoth
 
 ## Setup
 
-1. **Fill in the playbook.** Copy `templates/ai-playbook-template.md`, fill in every `<placeholder>`, and paste it into the standing instructions of every AI tool you use. Your folders, storage mode, writing style and signer name go here, not in `SKILL.md`, so you can update the skill without losing them.
-2. **Install the skill** in each tool (see below).
-3. **Start a task** with the start prompt.
+1. **Connect your files.** Turn on your tool's file connector: Google Drive for Google Docs, or SharePoint / OneDrive (Microsoft 365) for Microsoft files. The tool needs it to read your playbook and to keep ADs. For ADs, check that it can edit files, not only read them. A coding agent in a local folder needs no connector.
+2. **Set up the playbook.** Copy `templates/ai-playbook-template.md` and fill in every `<placeholder>`. Your folders, storage mode, writing style and signer name go here, not in `SKILL.md`, so you can update the skill without losing them. Then give it to each tool in one of two ways:
+   - **Keep it in a doc (recommended).** Save it as a Google Doc or a Word doc the tool can reach, and paste this pointer into the tool's custom instructions: "Before any task, read my AI playbook: `<link to the playbook doc>`. If it disagrees with these instructions or your memory, the playbook wins." You change one doc, and every tool reads the latest version.
+   - **Paste it in.** Paste the whole playbook into each tool's custom instructions. This needs no connector, but you update every tool by hand.
+
+   Custom instructions are in Claude under Settings > Your Claude > Instructions, in ChatGPT under Settings > Personalization > Custom instructions, and in Gemini under Settings & help > Personal Intelligence > Instructions for Gemini. Menus move; see the repo's `docs/install.md` for other tools.
+3. **Install the skill** in each tool (see below).
+4. **Start a task** with the start prompt.
 
 ## Install
 
@@ -44,6 +49,12 @@ The last sentence is optional. Point the tool at what you already have (meeting 
 Use this when you switch tools partway through a task:
 
 > Use the alignment-docs skill: read `<path or link to the AD>` and pick up the work from its Current state.
+
+Or just ask, in plain words:
+
+> Where are we on `<work title or workstream>`? What decisions are needed from me?
+
+The tool finds the AD by its title in your root folder, and answers with the status, the next step, and every decision that waits on you.
 
 ## What's in this folder
 

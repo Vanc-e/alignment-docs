@@ -64,6 +64,8 @@ Then open a second tool (set up the same way) and send:
 
 **What you should see:** the second tool reads the AD, says where the work stands, and continues from "Next:". It shouldn't ask for anything the AD already records.
 
+You can also ask in plain words, without the link: "Where are we on `<task>`? What decisions are needed from me?" The tool finds the AD in your root folder and answers from it. Once this works, it's how you'll pick up work most days.
+
 If it does ask, the AD is missing something. Note what it asked for. That's the gap to fix in how you (or the first tool) write the AD. For a stricter version of this check, see [try-the-handoff.md](try-the-handoff.md).
 
 ### 7. Finish

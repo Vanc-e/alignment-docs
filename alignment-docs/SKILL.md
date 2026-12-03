@@ -3,8 +3,9 @@ name: alignment-docs
 description: >-
   Use when work merits an alignment doc (AD), also called a ticket or handoff
   doc: create, update, split, read, work or pick up an AD, including when the
-  user switches AI tools partway through a task, so any agent or person can
-  continue the work cold.
+  user switches AI tools partway through a task, or asks where a piece of work
+  stands and what needs their decision, so any agent or person can continue
+  the work cold.
 metadata:
   version: 2.0.0
 ---
@@ -147,6 +148,7 @@ After the AD is filed, work it in three phases: questions, path approval, then e
 
 ## Pick up an AD
 
+- **Status questions.** The user may ask in plain words, for example "Where are we on the website redesign? What do you need from me?". Find the AD: search the root folder from the playbook for a title or topic that matches, and if several match, ask which one. Read it, then answer with the status, the next step, and every decision that waits on the user, each with its context and options. Do not start the work until the user says to.
 - Read the whole AD first, then the notes and sources that its header and Connections name. Cite their dates.
 - Current state shows where the work stopped and which step is next. Continue from that step. Do not start the work again.
 - If "Next:" needs a decision that is not in the Path yet, use the question form in "Work an AD" first.

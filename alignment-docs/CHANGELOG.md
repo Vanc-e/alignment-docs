@@ -11,6 +11,8 @@ Settings move out of the skill, so updates no longer overwrite them.
 - Removed `scripts/export-ads-to-md.gs`. A nightly export is an extension, not part of the skill. The README explains how Mode B works as an Obsidian vault.
 - README: setup steps, an install fix for ChatGPT (the file is too long to paste into custom instructions), and the tool requirement stated up front.
 - The skill description now also mentions tickets, handoffs, and switching tools.
+- Setup: the README and install guide now start with connecting your files (Google Drive, or SharePoint / OneDrive), and explain two ways to give tools the playbook: a doc plus a short pointer in custom instructions (recommended), or pasting it in. They say where custom instructions live in Claude, ChatGPT and Gemini. On Microsoft 365, ADs are `.md` files (Mode B).
+- Status questions: the skill now answers plain questions like "Where are we on X? What decisions are needed from me?" by finding the AD and reporting the status, the next step and the open decisions. The playbook template and the docs show this prompt.
 - Starting an AD: the start prompt now points the tool at your context (links, files, folders, pasted notes). The skill reads that context first, lists it under "How to pick this up", and writes facts that exist only in pasted text into the AD.
 - The example AD follows the signing rule.
 
