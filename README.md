@@ -2,13 +2,12 @@
 
 Alignment docs keep any AI tool on the same page as you. You get two things: an AI playbook that every tool reads first, and one alignment doc (AD) per task that records the goal, where things stand, and every decision so far. When you hit a usage limit or switch to your phone, the next tool reads the AD and keeps going.
 
-<!-- TODO(Vance): video. GitHub READMEs cannot embed a LinkedIn or YouTube player. Two options:
-     1. Edit this file on github.com, drag the .mp4 into the editor, and GitHub turns it into an inline player. Put the URL it gives you on its own line here.
-     2. Add a thumbnail image at assets/video-thumbnail.png and link it to the LinkedIn post:
-        [![Watch the 5-minute walkthrough](assets/video-thumbnail.png)](LINKEDIN_POST_URL)
-     Then delete the placeholder line below. -->
+<p align="center">
+  <img src="assets/the-whole-pattern.png" width="820" alt="The whole pattern: an AI tool of your choice, plus a connector to your files, plus a playbook, plus a skill that teaches any tool. Record the work, pick it back up.">
+</p>
 
-> **Video:** the 5-minute walkthrough goes here.
+<!-- TODO(Vance): once the video is posted, add a line here, for example:
+<p align="center"><a href="LINKEDIN_POST_URL">Watch the 6-minute walkthrough on LinkedIn</a></p> -->
 
 ### Why I built this
 
@@ -18,20 +17,25 @@ I tried second brains first: Logseq, Mem, Obsidian, Notion, and even my own MCP 
 
 Then I noticed that almost all the context I use every day already sits in Google Drive. That's where my teammates and my work documents are. So I kept Drive and taught my AI tools how to manage it. The memory lives in the files, not in the chat.
 
+<p align="center">
+  <img src="assets/teach-the-tools.png" width="720" alt="Teach the tools: organize the files, connect related notes, bundle each task's context, and hand off from one tool to another.">
+</p>
+
 ### How it works
 
-```mermaid
-flowchart LR
-    P["AI playbook<br/>(in every tool)"] --> A["Tool A<br/>pitches a plan"]
-    A -->|you approve| F["Dated folder + AD<br/>in Drive or a folder"]
-    A -->|logs each step| F
-    F -->|limit hit, or you switch| B["Tool B<br/>reads the AD first"]
-    B -->|continues from Next:| F
-```
+<p align="center">
+  <img src="assets/the-simplest-setup.png" width="720" alt="The simplest setup has two parts: an AI playbook, and an alignment doc with Goal, Initial, Target, Current and Path.">
+</p>
 
 1. **The playbook** reaches every tool through its standing instructions, either pasted in or as a short pointer to a doc the tool reads. It says who you are, where your files live, how they're organized, and what needs your OK. It's also where this skill's settings live.
 2. **The skill** teaches a tool how to file, work, update and pick up an AD.
 3. **The AD** is one doc per task. A tool pitches it to you first. Once you approve, the tool creates a dated folder for the task (your "ticket"), with the AD and links to the files the work needs. As the work moves, the tool asks you the decisions only you can make and logs each step.
+
+Here's what a handoff looks like:
+
+<p align="center">
+  <img src="assets/how-a-handoff-works.png" width="820" alt="A handoff: every tool reads the AI playbook first. Tool A pitches a plan and files the alignment doc on your OK. When a limit hits or you switch, Tool B reads the AD first and continues from Next. The doc is the handoff.">
+</p>
 
 ### What's in an AD
 
